@@ -20,11 +20,12 @@ html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 
 body {
   margin: 0;
-  font-family: "Space Grotesk", -apple-system, system-ui, sans-serif;
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-optical-sizing: auto;
   background: var(--bg);
   color: var(--text);
-  line-height: 1.7;
-  font-size: 16px;
+  line-height: 1.65;
+  font-size: 17.5px;
 }
 
 a { color: var(--accent); text-decoration: none; }
@@ -44,12 +45,11 @@ a:hover { text-decoration: underline; }
   display: flex; align-items: center; justify-content: space-between;
   height: 60px;
 }
-.nav .brand { font-weight: 600; color: var(--text); font-size: 15px; }
+.nav .brand { font-weight: 600; color: var(--text); font-size: 17px; }
 .nav .brand:hover { text-decoration: none; }
 .nav .links { display: flex; gap: 28px; }
 .nav .links a {
-  color: var(--muted); font-size: 13px; letter-spacing: 0.08em;
-  text-transform: uppercase; padding: 4px 0; border-bottom: 2px solid transparent;
+  color: var(--muted); font-size: 16px; padding: 4px 0; border-bottom: 2px solid transparent;
 }
 .nav .links a:hover, .nav .links a.active {
   color: var(--accent); text-decoration: none; border-bottom-color: var(--accent);
@@ -61,7 +61,7 @@ a:hover { text-decoration: underline; }
   display: grid; grid-template-columns: 1.4fr 1fr; gap: 64px; align-items: center;
 }
 .hero h1 {
-  font-size: 48px; font-weight: 400; color: var(--accent);
+  font-size: 54px; font-weight: 600; color: var(--accent); letter-spacing: -0.01em;
   margin: 0 0 12px; line-height: 1.15;
 }
 .hero .title { color: var(--muted); margin: 0 0 24px; line-height: 1.6; }
@@ -92,7 +92,7 @@ section.alt { background: var(--bg-alt); }
 .intro { color: var(--muted); max-width: 720px; margin: 0 0 36px; }
 
 h2 {
-  font-size: 24px; font-weight: 500; margin: 40px 0 18px; color: var(--text);
+  font-size: 27px; font-weight: 600; margin: 40px 0 18px; color: var(--text);
 }
 h2:first-of-type { margin-top: 0; }
 
@@ -106,7 +106,7 @@ h2:first-of-type { margin-top: 0; }
 .pub-list { list-style: none; margin: 0 0 12px; padding: 0; max-width: 860px; }
 .pub-list li { padding: 16px 0; border-bottom: 1px solid var(--line); }
 .pub-list li:first-child { border-top: 1px solid var(--line); }
-.pub-list a { font-weight: 500; font-size: 17px; line-height: 1.45; }
+.pub-list a { font-weight: 500; font-size: 18.5px; line-height: 1.45; }
 .pub-list .meta { color: var(--muted); font-size: 14px; margin-top: 4px; }
 .pub-list .meta em { font-style: italic; }
 
@@ -168,3 +168,20 @@ footer.site {
 
 /* Forthcoming articles (no link yet) */
 .pub-list .pub-title { font-weight: 500; font-size: 17px; line-height: 1.45; color: var(--text); }
+
+/* ---------- Course boxes (teaching) ---------- */
+.course {
+  background: #fff; border: 1px solid var(--line); border-radius: 4px;
+  padding: 22px 24px; margin-bottom: 14px; max-width: 860px;
+}
+.course h3 { margin: 0; font-size: 20px; font-weight: 600; }
+.course .meta { color: var(--muted); font-size: 14px; margin-top: 2px; }
+.course-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+.course .toggle { font-size: 13.5px; padding: 8px 14px; min-height: 40px; }
+.course .toggle span { display: inline-block; width: 1em; text-align: center; color: var(--accent); }
+.course .toggle[aria-expanded="true"] { border-color: var(--accent); color: var(--accent); background: #f4f7fc; }
+.course .toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.panel { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--line); }
+.panel p { margin: 0; }
+.panel .reviews { padding: 0; }
+.panel .note { color: var(--muted); font-style: italic; }
